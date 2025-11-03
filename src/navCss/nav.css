@@ -1,0 +1,21 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.dark{
+    background-color: black;
+    height: 100vh;
+    text-align: center;
+}
+.light{
+    background-color: #f7f5f5;
+    height: 100vh;
+    text-align: center;
+}
+button{
+    width: 150px;
+    height: 50px;
+    font-size: 1.5em;
+    border-radius: 20px;
+}
